@@ -64,5 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Form Health is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by signalfire) and added to the network as a stub for full-pipeline profiling.
-- https://www.formhealth.co/
+Form Health provides an online medical weight loss clinic that delivers personalized, physician‑led obesity and cardiometabolic care to individuals. It also offers employers, health plans, consultants and health providers access to obesity management medications and comprehensive care programs for their members or employees.
+
+**Areas:** Weight Loss · Obesity Management · Health Plans · Clinical Care
+
+## Form Health on APIs.io
+
+Everything profiled for Form Health is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/form-health/](https://apis.io/providers/form-health/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Form Health Core API](https://apis.io/apis/form-health/form-health-core-api/) — The core API from Form Health, for core.
+- [Form Health MCP API](https://apis.io/apis/form-health/form-health-mcp-api/) — The mcp API from Form Health, for mcp.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Form Health Agentic Access](https://apis.io/agentic-access/form-health/form-health-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ClientErrorReport](https://apis.io/schemas/form-health/form-health-client-error-report/)
+- [DryRunResult](https://apis.io/schemas/form-health/form-health-dry-run-result/)
+- [FormResponse](https://apis.io/schemas/form-health/form-health-form-response/)
+- [PageResponse](https://apis.io/schemas/form-health/form-health-page-response/)
+- [ResourceMeta](https://apis.io/schemas/form-health/form-health-resource-meta/)
+- [ShowResponse](https://apis.io/schemas/form-health/form-health-show-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Form Health Context](https://apis.io/jsonld/form-health/form-health-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Form Health API Rules](https://apis.io/rules/form-health/form-health-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Form Health Authentication](https://apis.io/security/form-health/form-health-authentication/)
+- [Form Health Domain Security](https://apis.io/security/form-health/form-health-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.formhealth.co/)
+- [Documentation](https://help.formhealth.co/)
+- [Getting started](https://help.formhealth.co/article/429-onboarding)
+- [Sign up](https://www.formhealth.co/learning-center/registered-dietitians-in-medical-weight-loss)
+- [Blog](https://www.formhealth.co/blog)
+- [Terms of service](https://www.formhealth.co/legal/terms-of-use)
+- [GitHub](https://github.com/formhealth)
+- [Status](https://status.formhealth.co/)
+
+## API Evangelist rating
+
+**Kin Score 43.8** — developing · rubric 0.38.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 62.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 34.9 |
+| Access clarity | 19.1 |
+
+**Agent readiness 40.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 11.7** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/form-health/](https://apis.io/providers/form-health/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Form Health: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/form-health/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
